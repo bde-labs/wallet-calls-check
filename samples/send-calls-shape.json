@@ -1,0 +1,1 @@
+{"method": "wallet_sendCalls", "params": [{"version": 3, "id": "0xabababababababababababababababababababababababababababababababab", "from": "0x1111111111111111111111111111111111111111", "chainId": "0x1", "atomicRequired": "true", "calls": [{"to": "0x2222222222222222222222222222222222222222", "gas": "0x1"}], "capabilities": {"a": 5}}]}

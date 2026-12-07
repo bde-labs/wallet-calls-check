@@ -1,0 +1,1 @@
+{"method": "wallet_getCapabilities", "result": {"0x0": {"flow": {"supported": true}}, "0x1": {"atomic": {"status": "supported"}}, "0xa": {"atomic": {"status": "ready"}}}}
